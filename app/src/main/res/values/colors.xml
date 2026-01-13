@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AgriScan Color Palette - Matching Web Design -->
+    
+    <!-- Primary Colors -->
+    <color name="primary">#22C55E</color>
+    <color name="primary_dark">#16A34A</color>
+    <color name="primary_light">#4ADE80</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#84CC16</color>
+    <color name="secondary_dark">#65A30D</color>
+    <color name="on_secondary">#1A1A1A</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    
+    <!-- Border and Divider -->
+    <color name="border">#E2E8F0</color>
+    <color name="divider">#F1F5F9</color>
+    
+    <!-- Status Colors -->
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEF2F2</color>
+    <color name="success">#22C55E</color>
+    <color name="warning">#F59E0B</color>
+    <color name="info">#3B82F6</color>
+    
+    <!-- Input Colors -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#E2E8F0</color>
+    <color name="input_border_focused">#22C55E</color>
+    
+    <!-- Overlay -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40FFFFFF</color>
+    
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    
+    <!-- Black and White -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    
+    <!-- Launcher Icon Background -->
+    <color name="ic_launcher_background">#22C55E</color>
+</resources>

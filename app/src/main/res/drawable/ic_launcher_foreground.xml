@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Main leaf shape with scan line effect -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,30C54,30 40,35 35,45C30,55 32,70 40,78C48,86 60,88 68,82C76,76 78,65 75,55C72,45 65,35 54,30Z"/>
+    
+    <!-- Leaf vein detail -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M54,32L54,75"/>
+    
+    <!-- Scanning lines effect -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M30,50L78,50"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M32,58L76,58"/>
+</vector>

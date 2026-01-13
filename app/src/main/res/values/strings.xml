@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">AgriScan</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to your AgriScan account</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="signing_in_button">Signing In…</string>
+    <string name="create_account_label">New to AgriScan?</string>
+    <string name="create_account_button">Create Account</string>
+    
+    <!-- Validation Errors -->
+    <string name="error_email_empty">Email is required</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_password_empty">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    
+    <!-- Authentication Errors -->
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_network">Network error. Please check your connection</string>
+    <string name="error_server">Server error. Please try again later</string>
+    <string name="error_unknown">An unexpected error occurred</string>
+    <string name="error_user_not_found">No account found with this email</string>
+    
+    <!-- Success Messages -->
+    <string name="login_success">Login successful</string>
+    
+    <!-- Registration URL -->
+    <string name="registration_url">https://xagriscan.netlify.app</string>
+    
+    <!-- Content Descriptions -->
+    <string name="logo_description">AgriScan Logo</string>
+    <string name="password_toggle_description">Toggle password visibility</string>
+    
+    <!-- Dashboard -->
+    <string name="menu_description">Menu</string>
+    <string name="language_english">English 🇬🇧</string>
+    <string name="language_arabic">Arabic 🇸🇦</string>
+    
+    <!-- Points System -->
+    <string name="points_label">Points</string>
+    <string name="top_up_indicator">Top Up +</string>
+    <string name="tap_to_add_points">Tap to add points</string>
+    <string name="top_up_title">Top Up Points</string>
+    <string name="purchase_success">Successfully purchased %1$d points!</string>
+    <string name="purchase_error">Error: %1$s</string>
+    
+    <!-- Payment Dialog -->
+    <string name="payment_details_title">Payment Details</string>
+    <string name="total_amount_label">Total Amount</string>
+    <string name="card_number_label">Card Number</string>
+    <string name="expiry_date_label">MM/YY</string>
+    <string name="cvc_label">CVC</string>
+    <string name="cardholder_name_label">Cardholder Name</string>
+    <string name="pay_securely_button">Pay %1$s Securely</string>
+    <string name="processing_payment">Processing Payment...</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="best_value_label">Best Value</string>
+    <string name="points_package_format">%1$d Points</string>
+    
+    <!-- General UI -->
+    <string name="loading">Loading...</string>
+    <string name="spraying_conditions_title">Spraying conditions</string>
+    <string name="analyzing">Analyzing...</string>
+    <string name="take_picture_button">Take a picture</string>
+    <string name="tap_to_explore">Tap to explore</string>
+    
+    <!-- Feature Carousel -->
+    <string name="feature_ai_diagnosis_title">AI Diagnosis</string>
+    <string name="feature_ai_diagnosis_desc">Instant plant disease detection</string>
+    <string name="feature_smart_scanning_title">Smart Scanning</string>
+    <string name="feature_smart_scanning_desc">Advanced image recognition</string>
+    <string name="feature_recommendations_title">Recommendations</string>
+    <string name="feature_recommendations_desc">Personalized care advice</string>
+    <string name="feature_treatment_plans_title">Treatment Plans</string>
+    <string name="feature_treatment_plans_desc">Step-by-step solutions</string>
+    <string name="feature_health_tracking_title">Health Tracking</string>
+    <string name="feature_health_tracking_desc">Monitor plant progress</string>
+    
+    <!-- Tools Section -->
+    <string name="professional_tools_title">Professional Tools</string>
+    <string name="tool_field_mapping">Field Mapping</string>
+    <string name="tool_profitability">Profitability</string>
+    <string name="tool_fertility_calc">Fertility Calc</string>
+    <string name="new_label">NEW</string>
+    
+    <!-- Navigation -->
+    <string name="nav_crops">Your crops</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_picture_desc">Profile picture</string>
+    <string name="edit_profile_desc">Edit</string>
+    <string name="current_role_label">Current Role</string>
+    <string name="account_details_title">Account Details</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="label_member_since">Member Since</string>
+    <string name="logout_button">Log Out</string>
+    <string name="profile_picture_updated">Profile picture updated</string>
+    <string name="error_save_image">Failed to save image</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="default_role">User</string>
+    <string name="na_placeholder">N/A</string>
+    
+    <!-- Crops -->
+    <string name="crop_apple">Apple</string>
+    <string name="crop_citrus">Citrus</string>
+    <string name="crop_corn">Corn</string>
+    <string name="crop_grapes">Grapes</string>
+    <string name="crop_olive">Olive</string>
+    <string name="crop_palm">Palm</string>
+    <string name="crop_potato">Potato</string>
+    <string name="crop_tomato">Tomato</string>
+    <string name="crop_watermelon">Watermelon</string>
+    <string name="crop_add_desc">Add crop</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">AgriScan</string>
+    <string name="scan_subtitle">Scan your crops for instant health analysis</string>
+    <string name="no_image_selected">No image selected</string>
+    <string name="scan_instruction">Take a photo or select from gallery</string>
+    <string name="camera_button">Camera</string>
+    <string name="gallery_button">Gallery</string>
+    <string name="analyzing_plant">Analyzing plant...</string>
+    <string name="analysis_complete">Analysis Complete</string>
+    <string name="detection_results_ready">Detection results ready</string>
+    <string name="crop_identified">Crop Identified</string>
+    <string name="health_status_title">Health Status</string>
+    <string name="disease_detected_title">Disease Detected</string>
+    <string name="confidence_label">Confidence</string>
+    <string name="alternative_predictions">Alternative Predictions</string>
+    <string name="alternative_prediction_format">Alternative #%d</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="analysis_failed_format">Analysis failed: %s</string>
+    <string name="ai_analysis_failed_format">AI analysis failed: %s</string>
+    
+    <!-- Weather Spraying -->
+    <string name="condition_favorable">Favorable</string>
+    <string name="condition_moderate">Moderate</string>
+    <string name="condition_unfavorable">Unfavorable</string>
+    
+    <string name="reason_thunderstorm">Thunderstorm conditions</string>
+    <string name="reason_rain">Rainfall detected</string>
+    <string name="reason_snow">Snow conditions</string>
+    <string name="reason_high_wind">High wind speed (%1$d km/h)</string>
+    <string name="reason_clear_sky">Clear sky, calm winds</string>
+    <string name="reason_good_conditions">Good conditions, light clouds</string>
+    <string name="reason_drizzle">Light drizzle</string>
+    <string name="reason_mist">Misty conditions</string>
+    <string name="reason_moderate_wind">Moderate wind (%1$d km/h)</string>
+    <string name="reason_heavy_clouds">Heavy cloud coverage</string>
+    <string name="reason_check_local">Check local conditions</string>
+
+    <!-- Weather Detail -->
+    <string name="daily_notifications_enabled">Daily notifications enabled at 8:00 AM</string>
+    <string name="notification_permission_denied">Notification permission denied. Enable in settings to receive daily updates.</string>
+    <string name="daily_notifications_disabled">Daily notifications disabled</string>
+    <string name="sunset_time">Sunset 6:30 PM</string>
+    <string name="ai_summary">AI summary</string>
+    <string name="ai_analyzing">AI is analyzing...</string>
+    <string name="generating_suggestion">Generating AI suggestion...</string>
+    <string name="get_daily_notification">Get this as a daily notification</string>
+    <string name="every_day_time">8:00 AM every day</string>
+    <string name="next_6_days">Next 6 days</string>
+    <string name="listen_to_ai">Listen to AI</string>
+    <string name="speaking">Speaking...</string>
+    <string name="initializing">Initializing...</string>
+    <string name="notifications_enabled_toast">Daily notifications enabled at 8:00 AM</string>
+    <string name="speech_error">Speech error occurred</string>
+    <string name="language_not_supported">Language not supported</string>
+    <string name="tts_init_failed">Text-to-speech initialization failed</string>
+    <string name="no_suggestion">No suggestion to read</string>
+    <string name="tts_not_ready">Text-to-speech not ready</string>
+    <string name="tts_not_available">Text-to-speech not available</string>
+    <string name="content_desc_info">Info</string>
+    <string name="content_desc_error">Error</string>
+    <string name="back_button_desc">Back</string>
+    <string name="menu_desc">Menu</string>
+    <string name="condition_rain">Rain</string>
+
+    <!-- Field Mapping Tool -->
+    <string name="tool_field_mapping_title">Field Mapping</string>
+    <string name="map_satellite_view">Satellite View</string>
+    <string name="map_standard_view">Standard Map</string>
+    <string name="map_locate_me">Locate Me</string>
+    <string name="map_toggle_type">Toggle Map</string>
+    <string name="map_pin_location">Pin My Location</string>
+    <string name="map_clear_all">Clear All</string>
+    <string name="map_undo_last">Undo Last</string>
+    <string name="map_you_are_here">You are here</string>
+    <string name="map_point_prefix">Point %1$d</string>
+    <string name="map_tap_edit_note">Tap to edit note</string>
+    <string name="map_center">Center</string>
+    <string name="map_zoom_field">Zoom to field</string>
+    <string name="map_note_title">Point Note</string>
+    <string name="map_note_hint">Enter details (e.g., \'Rocky corner\')</string>
+    <string name="save_button">Save</string>
+    <string name="map_area_ha_format">%.2f ha</string>
+    <string name="map_accuracy_format">±%1$dm</string>
+
+    <!-- Fertility Calculator Tool -->
+    <string name="fertility_wizard_title">Fertility Wizard</string>
+    <string name="step_1_title">Step 1: Select Plant</string>
+    <string name="step_1_subtitle">Choose the crop you want to analyze</string>
+    <string name="step_2_title">Step 2: Environment</string>
+    <string name="step_2_subtitle">Define your production scale</string>
+    <string name="label_num_trees">Number of Trees</string>
+    <string name="label_field_area_ha">Field Area (Hectares)</string>
+    <string name="label_yield_kg_tree">Target Yield (kg/tree)</string>
+    <string name="label_yield_tons_ha">Target Yield (Tons/ha)</string>
+    <string name="button_next_step">Next Step</string>
+    <string name="step_3_title">Step 3: Specific Data</string>
+    <string name="step_3_subtitle_format">Enter details for %1$s</string>
+    <string name="label_tree_age">Tree Age (years)</string>
+    <string name="label_canopy_diameter">Canopy Diameter (m)</string>
+    <string name="label_soil_ph">Soil pH Level</string>
+    <string name="label_tree_count">Tree Count</string>
+    <string name="label_last_year_yield">Last Year\'s Yield (kg)</string>
+    <string name="label_boron_presence">Boron Presence (Yes/No)</string>
+    <string name="label_variety">Variety (e.g. Medjool)</string>
+    <string name="label_frond_color">Frond Color (Green/Yellow)</string>
+    <string name="label_previous_crop">Previous Crop</string>
+    <string name="label_soil_texture">Soil Texture (Sandy/Clay)</string>
+    <string name="label_planting_depth">Planting Depth (cm)</string>
+    <string name="label_soil_k_level">Soil K Level (ppm)</string>
+    <string name="label_irrigation_type">Irrigation Type</string>
+    <string name="label_soil_calcium">Soil Calcium (ppm)</string>
+    <string name="label_vine_spacing">Vine Spacing (m)</string>
+    <string name="label_expected_brix">Expected Brix</string>
+    <string name="button_calculate_fertility">Calculate Fertility</string>
+    <string name="analysis_result_title">Analysis Result</string>
+    <string name="fertility_score_label">Fertility Score</string>
+    <string name="fertility_summary_format">Your soil is %1$d%% fertile for %2$s.</string>
+    <string name="recommendation_title">Recommendation</string>
+    <string name="pro_tip_title">Pro-Tip Insight</string>
+
+    <!-- Profitability Calculator Tool -->
+    <string name="profitability_calc_title">Profitability Calculator</string>
+    <string name="profitability_calc_subtitle">Calculate farm profits</string>
+    <string name="field_info_title">Field Information</string>
+    <string name="production_costs_title">Production Costs (MAD)</string>
+    <string name="cost_fertilizer">Fertilizer</string>
+    <string name="cost_seeds">Seeds/Seedlings</string>
+    <string name="cost_labor">Labor</string>
+    <string name="cost_irrigation">Irrigation/Water</string>
+    <string name="cost_pesticides">Pesticides</string>
+    <string name="cost_other">Other Costs</string>
+    <string name="total_costs_label">Total Costs:</string>
+    <string name="revenue_title">Revenue</string>
+    <string name="label_harvest_yield">Harvest Yield (kg/ton)</string>
+    <string name="label_selling_price">Selling Price per Unit (MAD)</string>
+    <string name="total_revenue_label">Total Revenue:</string>
+    <string name="profitability_analysis_title">Profitability Analysis</string>
+    <string name="net_profit_label">Net Profit</string>
+    <string name="profit_per_ha_label">Profit per Hectare:</string>
+    <string name="roi_label">ROI (Return on Investment):</string>
+    <string name="break_even_yield_label">Break-Even Yield:</string>
+    <string name="status_excellent">✅ Excellent profitability!</string>
+    <string name="status_good">✅ Good profit margins</string>
+    <string name="status_moderate">⚠️ Moderate profitability</string>
+    <string name="status_low">⚠️ Low profit margins</string>
+    <string name="status_loss">❌ Operating at a loss</string>
+    <string name="mad_currency">MAD</string>
+    <string name="mad_ha_unit">MAD/Ha</string>
+    <string name="units_label">units</string>
+
+    <!-- Library Section -->
+    <string name="library_title">Crop Library</string>
+    <string name="crops_available_format">%1$d crops available</string>
+    <string name="search_crops_hint">Search crops...</string>
+    <string name="clear_button">Clear</string>
+    <string name="filter_all">All</string>
+    <string name="no_crops_found">No crops found</string>
+    <string name="try_different_search">Try a different search or filter</string>
+    
+    <!-- Crop Detail Tabs -->
+    <string name="tab_overview">Overview</string>
+    <string name="tab_cultivation">Cultivation</string>
+    <string name="tab_requirements">Requirements</string>
+    <string name="tab_nutrition">Nutrition</string>
+    <string name="tab_resources">Resources</string>
+    
+    <!-- Crop Detail - Error States -->
+    <string name="crop_not_found">Crop not found</string>
+    <string name="go_back">Go Back</string>
+    
+    <!-- Crop Categories -->
+    <string name="category_tree_crop">Tree Crop</string>
+    <string name="category_field_crop">Field Crop</string>
+    <string name="category_vegetable_crop">Vegetable Crop</string>
+    <string name="category_tree">Tree</string>
+    <string name="category_field">Field Crop</string>
+    <string name="category_vegetable">Vegetable</string>
+    <string name="category_fruit">Fruit</string>
+    
+    <!-- Crop Detail - Overview Tab -->
+    <string name="about_title">About</string>
+    <string name="quick_facts_title">Quick Facts</string>
+    <string name="popular_varieties_title">Popular Varieties</string>
+    <string name="growth_cycle_label">Growth Cycle</string>
+    <string name="average_yield_label">Average Yield</string>
+    <string name="water_requirement_label">Water Requirement</string>
+    <string name="market_demand_label">Market Demand</string>
+    
+    <!-- Units and Measurements -->
+    <string name="unit_days">days</string>
+    <string name="unit_tons_ha">tons/ha</string>
+    <string name="unit_m3_ha">m³/ha</string>
+    <string name="unit_kg_ton">kg/ton</string>
+    <string name="unit_mm_day">mm/day</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_kg_tree">kg/tree</string>
+    
+    <!-- Crop Detail - Cultivation Tab -->
+    <string name="planting_season_title">Planting Season</string>
+    <string name="harvest_season_title">Harvest Season</string>
+    <string name="start_label">Start</string>
+    <string name="end_label">End</string>
+    <string name="growth_stages_title">Growth Stages</string>
+    <string name="best_practices_title">Best Practices</string>
+    
+    <!-- Crop Detail - Requirements Tab -->
+    <string name="temperature_title">Temperature</string>
+    <string name="optimal_range_label">Optimal Range</string>
+    <string name="to_connector">to</string>
+    <string name="minimum_label">Minimum</string>
+    <string name="maximum_label">Maximum</string>
+    <string name="soil_ph_title">Soil pH</string>
+    <string name="optimal_prefix">Optimal:</string>
+    <string name="range_prefix">Range:</string>
+    <string name="suitable_soil_types_title">Suitable Soil Types</string>
+    <string name="water_requirements_title">Water Requirements</string>
+    <string name="annual_requirement_label">Annual Requirement</string>
+    <string name="peak_daily_need_label">Peak Daily Need</string>
+    <string name="drought_sensitivity_label">Drought Sensitivity</string>
+    <string name="water_efficiency_label">Water Efficiency</string>
+    
+    <!-- Crop Detail - Nutrition Tab -->
+    <string name="npk_removal_title">NPK Removal per Ton</string>
+    <string name="recommended_npk_title">Recommended NPK</string>
+    <string name="fertilization_schedule_title">Fertilization Schedule</string>
+    <string name="application_prefix">Application:</string>
+    <string name="essential_micronutrients_title">Essential Micronutrients</string>
+    
+    <!-- Crop Detail - Resources Tab -->
+    <string name="learning_resources_title">Learning Resources</string>
+    <string name="certification_opportunities_title">Certification Opportunities</string>
+    <string name="common_issues_title">Common Issues</string>
+    
+    <!-- Dashboard Analytics Section -->
+    <string name="dashboard_analytics_title">Dashboard Analytics</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_healthy">Healthy</string>
+    <string name="stat_unhealthy">Unhealthy</string>
+    <string name="recent_scans_title">Recent Scans</string>
+    <string name="scan_locations_title">Scan Locations</string>
+    
+    <!-- Scan Status and Info -->
+    <string name="status_healthy">Healthy</string>
+    <string name="status_unhealthy">Unhealthy</string>
+    <string name="unknown_plant">Unknown Plant</string>
+    <string name="confident_format">%1$d%% confident</string>
+    <string name="confidence_prefix">Confidence:</string>
+    <string name="date_prefix">Date:</string>
+    
+    <!-- Analytics Charts -->
+    <string name="analytics_title">Analytics</string>
+    <string name="disease_distribution_title">Disease Distribution</string>
+    <string name="scan_activity_7days">Scan Activity (Last 7 Days)</string>
+    <string name="species_distribution_title">Species Distribution</string>
+    <string name="top_5_species_title">Top 5 Most Scanned Species</string>
+    
+    <!-- Map Markers -->
+    <string name="marker_healthy_prefix">✅ Healthy</string>
+    <string name="marker_unhealthy_prefix">⚠️</string>
+
+    <!-- Signup & Verification -->
+    <string name="username_label">Username</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="gender_optional_label">Gender (Optional)</string>
+    <string name="select_gender_hint">Select your gender</string>
+    <string name="age_optional_label">Age (Optional)</string>
+    <string name="enter_age_hint">Enter your age</string>
+    <string name="verification_code_label">Verification Code</string>
+    <string name="verification_code_placeholder">000000</string>
+
+    <!-- Camera & Scan -->
+    <string name="close_button">Close</string>
+    <string name="capture_button_desc">Capture</string>
+    <string name="captured_leaf_desc">Captured leaf</string>
+    <string name="unknown_error">Unknown error</string>
+
+    <!-- Content Descriptions -->
+    <string name="logo_desc">AgriScan Logo</string>
+    <string name="ai_icon_desc">AI</string>
+    <string name="agribot_desc">AgriBot</string>
+    <string name="clear_chat_desc">Clear chat</string>
+    <string name="send_button_desc">Send</string>
+
+    <!-- Weather Conditions -->
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_partly_cloudy">Partly Cloudy</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_rainy">Rainy</string>
+    <string name="weather_stormy">Stormy</string>
+    <string name="weather_clear">Clear</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_snowy">Snowy</string>
+    <string name="weather_foggy">Foggy</string>
+
+    <!-- ChatBot UI -->
+    <string name="chatbot_welcome_title">Hi! I\'m AgriBot 🌾</string>
+    <string name="chatbot_welcome_subtitle">Your friendly agricultural assistant.\nAsk me about crops, pests, fertilizers,\nand farming best practices!</string>
+    <string name="chatbot_status_online">Online • Agricultural Expert</string>
+    <string name="chatbot_typing_message">Type a message...</string>
+    <string name="chatbot_error_response">Sorry, I couldn\'t respond. Please try again! 🌱</string>
+    <string name="chatbot_suggestion_tomato">🍅 Tomato tips</string>
+    <string name="chatbot_suggestion_corn">🌽 Corn pests</string>
+
+    <!-- Soil Types -->
+    <string name="soil_sandy">Sandy</string>
+    <string name="soil_loam">Loam</string>
+    <string name="soil_clay">Clay</string>
+    <string name="soil_silt">Silt</string>
+    <string name="soil_sandy_loam">Sandy Loam</string>
+    <string name="soil_clay_loam">Clay Loam</string>
+    <string name="soil_silty_loam">Silty Loam</string>
+
+    <!-- Growth Stages -->
+    <string name="growth_germination">Germination</string>
+    <string name="growth_seedling">Seedling</string>
+    <string name="growth_vegetative">Vegetative Growth</string>
+    <string name="growth_flowering">Flowering</string>
+    <string name="growth_fruiting">Fruiting</string>
+    <string name="growth_maturity">Maturity</string>
+    <string name="growth_harvest">Harvest</string>
+
+    <!-- Season Names -->
+    <string name="season_spring">Spring</string>
+    <string name="season_summer">Summer</string>
+    <string name="season_autumn">Autumn</string>
+    <string name="season_fall">Fall</string>
+    <string name="season_winter">Winter</string>
+    <string name="season_year_round">Year-round</string>
+
+    <!-- Analytics & Charts -->
+    <string name="top_species_title">Top Species</string>
+
+    <!-- Crop/Species Names (for charts and displays) -->
+    <string name="species_palm">Palm</string>
+    <string name="species_watermelon">Watermelon</string>
+    <string name="species_corn">Corn</string>
+    <string name="species_maize">Maize</string>
+    <string name="species_tomato">Tomato</string>
+    <string name="species_citrus">Citrus</string>
+    <string name="species_apple">Apple</string>
+    <string name="species_grapes">Grapes</string>
+    <string name="species_olive">Olive</string>
+    <string name="species_potato">Potato</string>
+    <string name="species_wheat">Wheat</string>
+    <string name="species_rice">Rice</string>
+    <string name="species_cotton">Cotton</string>
+    <string name="species_banana">Banana</string>
+    <string name="species_mango">Mango</string>
+    <string name="species_strawberry">Strawberry</string>
+    <string name="species_cucumber">Cucumber</string>
+    <string name="species_pepper">Pepper</string>
+    <string name="species_eggplant">Eggplant</string>
+    <string name="species_onion">Onion</string>
+    <string name="species_garlic">Garlic</string>
+    <string name="species_carrot">Carrot</string>
+    <string name="species_lettuce">Lettuce</string>
+    <string name="species_cabbage">Cabbage</string>
+
+    <!-- Common Plant Diseases -->
+    <string name="disease_healthy">Healthy</string>
+    <string name="disease_early_blight">Early Blight</string>
+    <string name="disease_late_blight">Late Blight</string>
+    <string name="disease_leaf_mold">Leaf Mold</string>
+    <string name="disease_septoria_leaf_spot">Septoria Leaf Spot</string>
+    <string name="disease_spider_mites">Spider Mites</string>
+    <string name="disease_target_spot">Target Spot</string>
+    <string name="disease_mosaic_virus">Mosaic Virus</string>
+    <string name="disease_yellow_leaf_curl_virus">Yellow Leaf Curl Virus</string>
+    <string name="disease_bacterial_spot">Bacterial Spot</string>
+    <string name="disease_powdery_mildew">Powdery Mildew</string>
+    <string name="disease_downy_mildew">Downy Mildew</string>
+    <string name="disease_rust">Rust</string>
+    <string name="disease_anthracnose">Anthracnose</string>
+    <string name="disease_fusarium_wilt">Fusarium Wilt</string>
+    <string name="disease_verticillium_wilt">Verticillium Wilt</string>
+    <string name="disease_root_rot">Root Rot</string>
+    <string name="disease_stem_rot">Stem Rot</string>
+    <string name="disease_leaf_spot">Leaf Spot</string>
+    <string name="disease_black_rot">Black Rot</string>
+    <string name="disease_common_blight">Common Blight</string>
+    <string name="disease_gray_mold">Gray Mold</string>
+    <string name="disease_fire_blight">Fire Blight</string>
+    <string name="disease_canker">Canker</string>
+    <string name="disease_scab">Scab</string>
+
+</resources>
+
+
+
+
+
+
+
+

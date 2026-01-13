@@ -1,0 +1,9 @@
+        
+        // Floating Chat Button
+        FloatingChatButton(
+            onClick = { showChatBot = !showChatBot },
+            isExpanded = showChatBot,
+            modifier = Modifier.align(Alignment.BottomEnd)
+        )
+    }
+}

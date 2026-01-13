@@ -1,0 +1,29 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme using AppCompat -->
+    <!-- Material3 theming is handled in Jetpack Compose -->
+    <style name="Base.Theme.AgriScan" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/secondary</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.AgriScan" parent="Base.Theme.AgriScan" />
+</resources>
+
+
+
+

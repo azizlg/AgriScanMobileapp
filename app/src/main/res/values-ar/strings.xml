@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">أجري سكان</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">مرحباً بعودتك</string>
+    <string name="login_subtitle">سجل الدخول إلى حسابك في أجري سكان</string>
+    <string name="email_label">البريد الإلكتروني</string>
+    <string name="email_hint">أدخل بريدك الإلكتروني</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="password_hint">أدخل كلمة المرور</string>
+    <string name="sign_in_button">تسجيل الدخول</string>
+    <string name="signing_in_button">جاري تسجيل الدخول...</string>
+    <string name="create_account_label">جديد في أجري سكان؟</string>
+    <string name="create_account_button">إنشاء حساب</string>
+    
+    <!-- Validation Errors -->
+    <string name="error_email_empty">البريد الإلكتروني مطلوب</string>
+    <string name="error_email_invalid">يرجى إدخال عنوان بريد إلكتروني صحيح</string>
+    <string name="error_password_empty">كلمة المرور مطلوبة</string>
+    <string name="error_password_short">يجب أن تتكون كلمة المرور من 6 أحرف على الأقل</string>
+    
+    <!-- Authentication Errors -->
+    <string name="error_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="error_network">خطأ في الشبكة. يرجى التحقق من اتصالك</string>
+    <string name="error_server">خطأ في الخادم. يرجى المحاولة مرة أخرى لاحقاً</string>
+    <string name="error_unknown">حدث خطأ غير متوقع</string>
+    <string name="error_user_not_found">لم يتم العثور على حساب بهذا البريد الإلكتروني</string>
+    
+    <!-- Success Messages -->
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    
+    <!-- Registration URL -->
+    <string name="registration_url">https://xagriscan.netlify.app</string>
+    
+    <!-- Content Descriptions -->
+    <string name="logo_description">شعار أجري سكان</string>
+    <string name="password_toggle_description">إظهار/إخفاء كلمة المرور</string>
+    
+    <!-- Dashboard -->
+    <string name="menu_description">القائمة</string>
+    <string name="language_english">English 🇬🇧</string>
+    <string name="language_arabic">العربية 🇸🇦</string>
+    
+    <!-- Points System -->
+    <string name="points_label">نقاط</string>
+    <string name="top_up_indicator">شحن الرصيد +</string>
+    <string name="tap_to_add_points">اضغط لإضافة نقاط</string>
+    <string name="top_up_title">شحن النقاط</string>
+    <string name="purchase_success">تم شراء %1$d نقطة بنجاح!</string>
+    <string name="purchase_error">خطأ: %1$s</string>
+    
+    <!-- Payment Dialog -->
+    <string name="payment_details_title">تفاصيل الدفع</string>
+    <string name="total_amount_label">المبلغ الإجمالي</string>
+    <string name="card_number_label">رقم البطاقة</string>
+    <string name="expiry_date_label">السنة/الشهر</string>
+    <string name="cvc_label">رمز الأمان (CVC)</string>
+    <string name="cardholder_name_label">اسم حامل البطاقة</string>
+    <string name="pay_securely_button">دفع %1$s بأمان</string>
+    <string name="processing_payment">جاري معالجة الدفع...</string>
+    <string name="cancel_button">إلغاء</string>
+    <string name="best_value_label">أفضل قيمة</string>
+    <string name="points_package_format">%1$d نقطة</string>
+    
+    <!-- General UI -->
+    <string name="loading">جاري التحميل...</string>
+    <string name="spraying_conditions_title">ظروف الرش</string>
+    <string name="analyzing">جاري التحليل...</string>
+    <string name="take_picture_button">التقاط صورة</string>
+    <string name="tap_to_explore">اضغط للاستكشاف</string>
+    
+    <!-- Feature Carousel -->
+    <string name="feature_ai_diagnosis_title">تشخيص بالذكاء الاصطناعي</string>
+    <string name="feature_ai_diagnosis_desc">كشف فوري عن أمراض النبات</string>
+    <string name="feature_smart_scanning_title">مسح ذكي</string>
+    <string name="feature_smart_scanning_desc">تعرف متقدم على الصور</string>
+    <string name="feature_recommendations_title">توصيات</string>
+    <string name="feature_recommendations_desc">نصائح رعاية مخصصة</string>
+    <string name="feature_treatment_plans_title">خطط العلاج</string>
+    <string name="feature_treatment_plans_desc">حلول خطوة بخطوة</string>
+    <string name="feature_health_tracking_title">تتبع الصحة</string>
+    <string name="feature_health_tracking_desc">مراقبة تقدم حالة النبات</string>
+    
+    <!-- Tools Section -->
+    <string name="professional_tools_title">أدوات احترافية</string>
+    <string name="tool_field_mapping">تخطيط الحقل</string>
+    <string name="tool_profitability">الربحية</string>
+    <string name="tool_fertility_calc">حاسبة الخصوبة</string>
+    <string name="new_label">جديد</string>
+    
+    <!-- Navigation -->
+    <string name="nav_crops">محاصيلك</string>
+    <string name="nav_dashboard">اللوحة الرئيسية</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_picture_desc">صورة الملف الشخصي</string>
+    <string name="edit_profile_desc">تعديل</string>
+    <string name="current_role_label">الدور الحالي</string>
+    <string name="account_details_title">تفاصيل الحساب</string>
+    <string name="label_username">اسم المستخدم</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="label_member_since">عضو منذ</string>
+    <string name="logout_button">تسجيل الخروج</string>
+    <string name="profile_picture_updated">تم تحديث صورة الملف الشخصي</string>
+    <string name="error_save_image">فشل حفظ الصورة</string>
+    <string name="error_prefix">خطأ: %1$s</string>
+    <string name="default_role">مستخدم</string>
+    <string name="na_placeholder">غير متاح</string>
+    
+    <!-- Crops -->
+    <string name="crop_apple">تفاح</string>
+    <string name="crop_citrus">حمضيات</string>
+    <string name="crop_corn">ذرة</string>
+    <string name="crop_grapes">عنب</string>
+    <string name="crop_olive">زيتون</string>
+    <string name="crop_palm">نخيل</string>
+    <string name="crop_potato">بطاطس</string>
+    <string name="crop_tomato">طماطم</string>
+    <string name="crop_watermelon">بطيخ</string>
+    <string name="crop_add_desc">إضافة محصول</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">أجري سكان</string>
+    <string name="scan_subtitle">امسح محاصيلك للحصول على تحليل صحي فوري</string>
+    <string name="no_image_selected">لم يتم تحديد صورة</string>
+    <string name="scan_instruction">التقط صورة أو اختر من المعرض</string>
+    <string name="camera_button">الكاميرا</string>
+    <string name="gallery_button">المعرض</string>
+    <string name="analyzing_plant">جاري تحليل النبات...</string>
+    <string name="analysis_complete">تم التحليل</string>
+    <string name="detection_results_ready">نتائج الكشف جاهزة</string>
+    <string name="crop_identified">المحصول المحدد</string>
+    <string name="health_status_title">الحالة الصحية</string>
+    <string name="disease_detected_title">تم اكتشاف مرض</string>
+    <string name="confidence_label">مستوى الثقة</string>
+    <string name="alternative_predictions">توقعات بديلة</string>
+    <string name="alternative_prediction_format">بديل #%d</string>
+    <string name="camera_permission_required">إذن الكاميرا مطلوب</string>
+    <string name="analysis_failed_format">فشل التحليل: %s</string>
+    <string name="ai_analysis_failed_format">فشل تحليل الذكاء الاصطناعي: %s</string>
+    
+    <!-- Weather Spraying -->
+    <string name="condition_favorable">ملائمة</string>
+    <string name="condition_moderate">معتدلة</string>
+    <string name="condition_unfavorable">غير ملائمة</string>
+    
+    <string name="reason_thunderstorm">ظروف عاصفة رعدية</string>
+    <string name="reason_rain">تم رصد هطول أمطار</string>
+    <string name="reason_snow">ظروف ثلجية</string>
+    <string name="reason_high_wind">سرعة رياح عالية (%1$d كم/س)</string>
+    <string name="reason_clear_sky">سماء صافية، رياح هادئة</string>
+    <string name="reason_good_conditions">ظروف جيدة، غيوم خفيفة</string>
+    <string name="reason_drizzle">رذاذ خفيف</string>
+    <string name="reason_mist">ظروف ضبابية</string>
+    <string name="reason_moderate_wind">رياح معتدلة (%1$d كم/س)</string>
+    <string name="reason_heavy_clouds">غطاء سحابي كثيف</string>
+    <string name="reason_check_local">تحقق من الظروف المحلية</string>
+
+    <!-- Weather Detail -->
+    <string name="daily_notifications_enabled">تم تفعيل الإشعارات اليومية في الساعة 8:00 صباحاً</string>
+    <string name="notification_permission_denied">تم رفض إذن الإشعارات. قم بتمكينه في الإعدادات لتلقي التحديثات.</string>
+    <string name="daily_notifications_disabled">تم تعطيل الإشعارات اليومية</string>
+    <string name="sunset_time">غروب الشمس 6:30 مساءً</string>
+    <string name="ai_summary">ملخص الذكاء الاصطناعي</string>
+    <string name="ai_analyzing">الذكاء الاصطناعي يحلل...</string>
+    <string name="generating_suggestion">جاري إنشاء اقتراح...</string>
+    <string name="get_daily_notification">احصل على هذا كإشعار يومي</string>
+    <string name="every_day_time">8:00 صباحاً كل يوم</string>
+    <string name="next_6_days">الـ 6 أيام القادمة</string>
+    <string name="listen_to_ai">استمع للذكاء الاصطناعي</string>
+    <string name="speaking">جاري التحدث...</string>
+    <string name="initializing">جاري البدء...</string>
+    <string name="notifications_enabled_toast">تم تفعيل الإشعارات اليومية في الساعة 8:00 صباحاً</string>
+    <string name="speech_error">حدث خطأ في الكلام</string>
+    <string name="language_not_supported">اللغة غير مدعومة</string>
+    <string name="tts_init_failed">فشل تهيئة تحويل النص إلى كلام</string>
+    <string name="no_suggestion">لا يوجد اقتراح للقراءة</string>
+    <string name="tts_not_ready">تحويل النص إلى كلام غير جاهز</string>
+    <string name="tts_not_available">تحويل النص إلى كلام غير متاح</string>
+    <string name="content_desc_info">معلومات</string>
+    <string name="content_desc_error">خطأ</string>
+    <string name="back_button_desc">رجوع</string>
+    <string name="menu_desc">القائمة</string>
+    <string name="condition_rain">مطر</string>
+
+    <!-- Field Mapping Tool -->
+    <string name="tool_field_mapping_title">تخطيط الحقل</string>
+    <string name="map_satellite_view">عرض القمر الصناعي</string>
+    <string name="map_standard_view">خريطة قياسية</string>
+    <string name="map_locate_me">تحديد موقعي</string>
+    <string name="map_toggle_type">تبديل الخريطة</string>
+    <string name="map_pin_location">تثبيت موقعي</string>
+    <string name="map_clear_all">مسح الكل</string>
+    <string name="map_undo_last">تراجع عن الأخير</string>
+    <string name="map_you_are_here">أنت هنا</string>
+    <string name="map_point_prefix">نقطة %1$d</string>
+    <string name="map_tap_edit_note">اضغط لتعديل الملاحظة</string>
+    <string name="map_center">توسيط</string>
+    <string name="map_zoom_field">تكبير للحقل</string>
+    <string name="map_note_title">ملاحظة النقطة</string>
+    <string name="map_note_hint">أدخل التفاصيل (مثل: زاوية صخرية)</string>
+    <string name="save_button">حفظ</string>
+    <string name="map_area_ha_format">%.2f هكتار</string>
+    <string name="map_accuracy_format">±%1$dم</string>
+
+    <!-- Fertility Calculator Tool -->
+    <string name="fertility_wizard_title">معالج الخصوبة</string>
+    <string name="step_1_title">الخطوة 1: اختر النبات</string>
+    <string name="step_1_subtitle">اختر المحصول الذي تريد تحليله</string>
+    <string name="step_2_title">الخطوة 2: البيئة</string>
+    <string name="step_2_subtitle">حدد حجم الإنتاج الخاص بك</string>
+    <string name="label_num_trees">عدد الأشجار</string>
+    <string name="label_field_area_ha">مساحة الحقل (هكتار)</string>
+    <string name="label_yield_kg_tree">الإنتاج المستهدف (كجم/شجرة)</string>
+    <string name="label_yield_tons_ha">الإنتاج المستهدف (طن/هكتار)</string>
+    <string name="button_next_step">الخطوة التالية</string>
+    <string name="step_3_title">الخطوة 3: بيانات محددة</string>
+    <string name="step_3_subtitle_format">أدخل تفاصيل لـ %1$s</string>
+    <string name="label_tree_age">عمر الشجرة (سنوات)</string>
+    <string name="label_canopy_diameter">قطر المظلة (م)</string>
+    <string name="label_soil_ph">مستوى حموضة التربة (pH)</string>
+    <string name="label_tree_count">عدد الأشجار</string>
+    <string name="label_last_year_yield">إنتاج العام الماضي (كجم)</string>
+    <string name="label_boron_presence">وجود البورون (نعم/لا)</string>
+    <string name="label_variety">الصنف (مثل المجدول)</string>
+    <string name="label_frond_color">لون السعف (أخضر/أصفر)</string>
+    <string name="label_previous_crop">المحصول السابق</string>
+    <string name="label_soil_texture">نسيج التربة (رملي/طيني)</string>
+    <string name="label_planting_depth">عمق الزراعة (سم)</string>
+    <string name="label_soil_k_level">مستوى البوتاسيوم (ppm)</string>
+    <string name="label_irrigation_type">نوع الري</string>
+    <string name="label_soil_calcium">كالسيوم التربة (ppm)</string>
+    <string name="label_vine_spacing">تباعد الكروم (م)</string>
+    <string name="label_expected_brix">البريكس المتوقع</string>
+    <string name="button_calculate_fertility">حساب الخصوبة</string>
+    <string name="analysis_result_title">نتيجة التحليل</string>
+    <string name="fertility_score_label">درجة الخصوبة</string>
+    <string name="fertility_summary_format">تربتك خصبة بنسبة %1$d%% لـ %2$s.</string>
+    <string name="recommendation_title">توصية</string>
+    <string name="pro_tip_title">نصيحة احترافية</string>
+
+    <!-- Profitability Calculator Tool -->
+    <string name="profitability_calc_title">حاسبة الربحية</string>
+    <string name="profitability_calc_subtitle">حساب أرباح المزرعة</string>
+    <string name="field_info_title">معلومات الحقل</string>
+    <string name="production_costs_title">تكاليف الإنتاج (درهم)</string>
+    <string name="cost_fertilizer">الأسمدة</string>
+    <string name="cost_seeds">البذور/الشتلات</string>
+    <string name="cost_labor">العمالة</string>
+    <string name="cost_irrigation">الري/الماء</string>
+    <string name="cost_pesticides">المبيدات</string>
+    <string name="cost_other">تكاليف أخرى</string>
+    <string name="total_costs_label">إجمالي التكاليف:</string>
+    <string name="revenue_title">الإيرادات</string>
+    <string name="label_harvest_yield">محصول الحصاد (كجم/طن)</string>
+    <string name="label_selling_price">سعر البيع للوحدة (درهم)</string>
+    <string name="total_revenue_label">إجمالي الإيرادات:</string>
+    <string name="profitability_analysis_title">تحليل الربحية</string>
+    <string name="net_profit_label">صافي الربح</string>
+    <string name="profit_per_ha_label">الربح لكل هكتار:</string>
+    <string name="roi_label">عائد الاستثمار (ROI):</string>
+    <string name="break_even_yield_label">نقطة التعادل:</string>
+    <string name="status_excellent">✅ ربحية ممتازة!</string>
+    <string name="status_good">✅ هامش ربح جيد</string>
+    <string name="status_moderate">⚠️ ربحية معتدلة</string>
+    <string name="status_low">⚠️ هامش ربح منخفض</string>
+    <string name="status_loss">❌ تشغيل بخسارة</string>
+    <string name="mad_currency">د.م</string>
+    <string name="mad_ha_unit">د.م/هكتار</string>
+    <string name="units_label">وحدات</string>
+
+    <!-- Library Section -->
+    <string name="library_title">مكتبة المحاصيل</string>
+    <string name="crops_available_format">%1$d محصول متاح</string>
+    <string name="search_crops_hint">البحث عن المحاصيل...</string>
+    <string name="clear_button">مسح</string>
+    <string name="filter_all">الكل</string>
+    <string name="no_crops_found">لم يتم العثور على محاصيل</string>
+    <string name="try_different_search">جرب بحثًا أو تصفية مختلفة</string>
+    
+    <!-- Crop Detail Tabs -->
+    <string name="tab_overview">نظرة عامة</string>
+    <string name="tab_cultivation">الزراعة</string>
+    <string name="tab_requirements">المتطلبات</string>
+    <string name="tab_nutrition">التغذية</string>
+    <string name="tab_resources">الموارد</string>
+    
+    <!-- Crop Detail - Error States -->
+    <string name="crop_not_found">المحصول غير موجود</string>
+    <string name="go_back">العودة</string>
+    
+    <!-- Crop Categories -->
+    <string name="category_tree_crop">محصول شجري</string>
+    <string name="category_field_crop">محصول حقلي</string>
+    <string name="category_vegetable_crop">محصول خضري</string>
+    <string name="category_tree">شجري</string>
+    <string name="category_field">حقلي</string>
+    <string name="category_vegetable">خضري</string>
+    <string name="category_fruit">فاكهة</string>
+    
+    <!-- Crop Detail - Overview Tab -->
+    <string name="about_title">حول</string>
+    <string name="quick_facts_title">حقائق سريعة</string>
+    <string name="popular_varieties_title">الأصناف الشائعة</string>
+    <string name="growth_cycle_label">دورة النمو</string>
+    <string name="average_yield_label">متوسط الإنتاج</string>
+    <string name="water_requirement_label">الاحتياج المائي</string>
+    <string name="market_demand_label">الطلب في السوق</string>
+    
+    <!-- Units and Measurements -->
+    <string name="unit_days">أيام</string>
+    <string name="unit_tons_ha">طن/هكتار</string>
+    <string name="unit_m3_ha">م³/هكتار</string>
+    <string name="unit_kg_ton">كجم/طن</string>
+    <string name="unit_mm_day">مم/يوم</string>
+    <string name="unit_celsius">°م</string>
+    <string name="unit_kg_tree">كجم/شجرة</string>
+    
+    <!-- Crop Detail - Cultivation Tab -->
+    <string name="planting_season_title">موسم الزراعة</string>
+    <string name="harvest_season_title">موسم الحصاد</string>
+    <string name="start_label">البداية</string>
+    <string name="end_label">النهاية</string>
+    <string name="growth_stages_title">مراحل النمو</string>
+    <string name="best_practices_title">أفضل الممارسات</string>
+    
+    <!-- Crop Detail - Requirements Tab -->
+    <string name="temperature_title">درجة الحرارة</string>
+    <string name="optimal_range_label">النطاق الأمثل</string>
+    <string name="to_connector">إلى</string>
+    <string name="minimum_label">الحد الأدنى</string>
+    <string name="maximum_label">الحد الأقصى</string>
+    <string name="soil_ph_title">حموضة التربة (pH)</string>
+    <string name="optimal_prefix">الأمثل:</string>
+    <string name="range_prefix">النطاق:</string>
+    <string name="suitable_soil_types_title">أنواع التربة المناسبة</string>
+    <string name="water_requirements_title">الاحتياجات المائية</string>
+    <string name="annual_requirement_label">الاحتياج السنوي</string>
+    <string name="peak_daily_need_label">الاحتياج اليومي في الذروة</string>
+    <string name="drought_sensitivity_label">حساسية الجفاف</string>
+    <string name="water_efficiency_label">كفاءة المياه</string>
+    
+    <!-- Crop Detail - Nutrition Tab -->
+    <string name="npk_removal_title">امتصاص NPK لكل طن</string>
+    <string name="recommended_npk_title">نسبة NPK الموصى بها</string>
+    <string name="fertilization_schedule_title">جدول التسميد</string>
+    <string name="application_prefix">التطبيق:</string>
+    <string name="essential_micronutrients_title">العناصر الدقيقة الأساسية</string>
+    
+    <!-- Crop Detail - Resources Tab -->
+    <string name="learning_resources_title">موارد التعلم</string>
+    <string name="certification_opportunities_title">فرص الشهادات</string>
+    <string name="common_issues_title">المشاكل الشائعة</string>
+    
+    <!-- Dashboard Analytics Section -->
+    <string name="dashboard_analytics_title">تحليلات لوحة التحكم</string>
+    <string name="stat_total">الإجمالي</string>
+    <string name="stat_healthy">سليم</string>
+    <string name="stat_unhealthy">مريض</string>
+    <string name="recent_scans_title">الفحوصات الأخيرة</string>
+    <string name="scan_locations_title">مواقع الفحص</string>
+    
+    <!-- Scan Status and Info -->
+    <string name="status_healthy">سليم</string>
+    <string name="status_unhealthy">مريض</string>
+    <string name="unknown_plant">نبات غير معروف</string>
+    <string name="confident_format">%1$d%% مؤكد</string>
+    <string name="confidence_prefix">الثقة:</string>
+    <string name="date_prefix">التاريخ:</string>
+    
+    <!-- Analytics Charts -->
+    <string name="analytics_title">التحليلات</string>
+    <string name="disease_distribution_title">توزيع الأمراض</string>
+    <string name="scan_activity_7days">نشاط الفحص (آخر 7 أيام)</string>
+    <string name="species_distribution_title">توزيع الأنواع</string>
+    <string name="top_5_species_title">أكثر 5 أنواع فحصًا</string>
+    
+    <!-- Map Markers -->
+    <string name="marker_healthy_prefix">✅ سليم</string>
+    <string name="marker_unhealthy_prefix">⚠️</string>
+
+    <!-- Signup & Verification -->
+    <string name="username_label">اسم المستخدم</string>
+    <string name="confirm_password_label">تأكيد كلمة المرور</string>
+    <string name="gender_optional_label">الجنس (اختياري)</string>
+    <string name="select_gender_hint">اختر جنسك</string>
+    <string name="age_optional_label">العمر (اختياري)</string>
+    <string name="enter_age_hint">أدخل عمرك</string>
+    <string name="verification_code_label">رمز التحقق</string>
+    <string name="verification_code_placeholder">000000</string>
+
+    <!-- Camera & Scan -->
+    <string name="close_button">إغلاق</string>
+    <string name="capture_button_desc">التقاط</string>
+    <string name="captured_leaf_desc">ورقة ملتقطة</string>
+    <string name="unknown_error">خطأ غير معروف</string>
+
+    <!-- Content Descriptions -->
+    <string name="logo_desc">شعار AgriScan</string>
+    <string name="ai_icon_desc">الذكاء الاصطناعي</string>
+    <string name="agribot_desc">AgriBot</string>
+    <string name="clear_chat_desc">مسح المحادثة</string>
+    <string name="send_button_desc">إرسال</string>
+
+    <!-- Weather Conditions -->
+    <string name="weather_sunny">مشمس</string>
+    <string name="weather_partly_cloudy">غائم جزئياً</string>
+    <string name="weather_cloudy">غائم</string>
+    <string name="weather_rainy">ممطر</string>
+    <string name="weather_stormy">عاصف</string>
+    <string name="weather_clear">صافٍ</string>
+    <string name="weather_overcast">ملبد بالغيوم</string>
+    <string name="weather_snowy">مثلج</string>
+    <string name="weather_foggy">ضبابي</string>
+
+    <!-- ChatBot UI -->
+    <string name="chatbot_welcome_title">مرحباً! أنا AgriBot 🌾</string>
+    <string name="chatbot_welcome_subtitle">مساعدك الزراعي الودود.\nاسألني عن المحاصيل والآفات والأسمدة\nوأفضل الممارسات الزراعية!</string>
+    <string name="chatbot_status_online">متصل • خبير زراعي</string>
+    <string name="chatbot_typing_message">اكتب رسالة...</string>
+    <string name="chatbot_error_response">عذراً، لم أتمكن من الرد. يرجى المحاولة مرة أخرى! 🌱</string>
+    <string name="chatbot_suggestion_tomato">🍅 نصائح الطماطم</string>
+    <string name="chatbot_suggestion_corn">🌽 آفات الذرة</string>
+
+    <!-- Soil Types -->
+    <string name="soil_sandy">رملي</string>
+    <string name="soil_loam">طمي</string>
+    <string name="soil_clay">طيني</string>
+    <string name="soil_silt">غريني</string>
+    <string name="soil_sandy_loam">طمي رملي</string>
+    <string name="soil_clay_loam">طمي طيني</string>
+    <string name="soil_silty_loam">طمي غريني</string>
+
+    <!-- Growth Stages -->
+    <string name="growth_germination">الإنبات</string>
+    <string name="growth_seedling">الشتلة</string>
+    <string name="growth_vegetative">النمو الخضري</string>
+    <string name="growth_flowering">الإزهار</string>
+    <string name="growth_fruiting">الإثمار</string>
+    <string name="growth_maturity">النضج</string>
+    <string name="growth_harvest">الحصاد</string>
+
+    <!-- Season Names -->
+    <string name="season_spring">الربيع</string>
+    <string name="season_summer">الصيف</string>
+    <string name="season_autumn">الخريف</string>
+    <string name="season_fall">الخريف</string>
+    <string name="season_winter">الشتاء</string>
+    <string name="season_year_round">على مدار السنة</string>
+
+    <!-- Analytics & Charts -->
+    <string name="top_species_title">أكثر الأنواع</string>
+
+    <!-- Crop/Species Names (for charts and displays) -->
+    <string name="species_palm">نخيل</string>
+    <string name="species_watermelon">بطيخ</string>
+    <string name="species_corn">ذرة</string>
+    <string name="species_maize">ذرة</string>
+    <string name="species_tomato">طماطم</string>
+    <string name="species_citrus">حمضيات</string>
+    <string name="species_apple">تفاح</string>
+    <string name="species_grapes">عنب</string>
+    <string name="species_olive">زيتون</string>
+    <string name="species_potato">بطاطس</string>
+    <string name="species_wheat">قمح</string>
+    <string name="species_rice">أرز</string>
+    <string name="species_cotton">قطن</string>
+    <string name="species_banana">موز</string>
+    <string name="species_mango">مانجو</string>
+    <string name="species_strawberry">فراولة</string>
+    <string name="species_cucumber">خيار</string>
+    <string name="species_pepper">فلفل</string>
+    <string name="species_eggplant">باذنجان</string>
+    <string name="species_onion">بصل</string>
+    <string name="species_garlic">ثوم</string>
+    <string name="species_carrot">جزر</string>
+    <string name="species_lettuce">خس</string>
+    <string name="species_cabbage">ملفوف</string>
+
+    <!-- Common Plant Diseases -->
+    <string name="disease_healthy">سليم</string>
+    <string name="disease_early_blight">اللفحة المبكرة</string>
+    <string name="disease_late_blight">اللفحة المتأخرة</string>
+    <string name="disease_leaf_mold">عفن الأوراق</string>
+    <string name="disease_septoria_leaf_spot">بقعة أوراق السبتوريا</string>
+    <string name="disease_spider_mites">العنكبوت الأحمر</string>
+    <string name="disease_target_spot">بقعة الهدف</string>
+    <string name="disease_mosaic_virus">فيروس الموزاييك</string>
+    <string name="disease_yellow_leaf_curl_virus">فيروس تجعد الأوراق الأصفر</string>
+    <string name="disease_bacterial_spot">البقعة البكتيرية</string>
+    <string name="disease_powdery_mildew">البياض الدقيقي</string>
+    <string name="disease_downy_mildew">البياض الزغبي</string>
+    <string name="disease_rust">الصدأ</string>
+    <string name="disease_anthracnose">الأنثراكنوز</string>
+    <string name="disease_fusarium_wilt">ذبول الفيوزاريوم</string>
+    <string name="disease_verticillium_wilt">ذبول الفيرتيسيليوم</string>
+    <string name="disease_root_rot">عفن الجذور</string>
+    <string name="disease_stem_rot">عفن الساق</string>
+    <string name="disease_leaf_spot">بقعة الأوراق</string>
+    <string name="disease_black_rot">العفن الأسود</string>
+    <string name="disease_common_blight">اللفحة العادية</string>
+    <string name="disease_gray_mold">العفن الرمادي</string>
+    <string name="disease_fire_blight">اللفحة النارية</string>
+    <string name="disease_canker">التقرح</string>
+    <string name="disease_scab">الجرب</string>
+
+</resources>
+
+
+
