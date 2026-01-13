@@ -21,7 +21,7 @@ AgriScan is a cutting-edge mobile application that revolutionizes farming throug
 - **Historical Tracking**: View past scans and monitor disease patterns
 
 ### 📚 Intelligent Crop Library
-- **30+ Crop Knowledge Base**: Detailed information on trees, field crops, and vegetables
+- **9+ Crop Knowledge Base**: Detailed information on trees, field crops, and vegetables
 - **Multilingual Support**: Full Arabic and English localization
 - **Interactive AI Chatbot**: Ask questions and get expert agricultural advice
 - **Complete Cultivation Guides**: 
@@ -282,14 +282,6 @@ Copyright © 2025 AgriScan. All rights reserved.
 - **Material Design**: For beautiful UI components
 - **OpenWeather**: For accurate weather data
 
----
-
-## 📞 Support
-
-For questions, issues, or feature requests:
-- 📧 Email: support@agriscan.com
-- 🌐 Website: [https://xagriscan.netlify.app](https://xagriscan.netlify.app)
-- 🐛 Issues: [GitHub Issues](https://github.com/azizlg/AgriScanMobileapp/issues)
 
 ---
 
